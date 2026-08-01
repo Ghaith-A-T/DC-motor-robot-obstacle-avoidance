@@ -40,8 +40,6 @@ An Arduino-based robot developed using **Tinkercad Simulation**. The project dem
 
 ## 📷 Circuit Preview
 
-> Replace the image below with your circuit screenshot.
-
 ![Circuit](Project1-Circuit.png)
 
 ---
