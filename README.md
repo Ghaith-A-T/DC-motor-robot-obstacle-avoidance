@@ -90,5 +90,3 @@ dc-motor-robot-obstacle-avoidance/
 ## 👨‍💻 Author
 
 **Ghaith**
-
-Software Engineering Student | Robotics & AI Enthusiast
